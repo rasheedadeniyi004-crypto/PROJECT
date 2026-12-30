@@ -80,4 +80,6 @@ while True:  # A while true loop that dring back the question...
 
 
     except ValueError: # A except that print when theres an error
+
         print("Please enter a valid whole number.")
+print("hello world !")
