@@ -12,7 +12,6 @@ print(f"Welcome {name}!")
 print("=" * 50)
 salary = int(input("Enter income : "))
 
-
 try: 
 
  while True:  # A while true loop that dring back the question...
@@ -31,7 +30,10 @@ try:
 
     if choose == 1:
         date =input("Date (YYYY-MM-DD) : ")
-        category = input("Category (transport/food/data/rent/other): ")
+        category = input("Category (transport/food/data/rent/others): ")
+
+        # if category == "others":
+        #     category = input("ENTER catogory : ")
         amount=int(input(f"Enter amount of {category} : "))
         if amount < 0 :
             print("Error: amount must be a positive number. Please try again. ")
