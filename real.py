@@ -10,8 +10,6 @@ print(f"Welcome {name}!")
 
 print("=" * 50)
 
-salary = int(input("Enter monthly salary: "))
-balance = salary
 
 while True:  # A while true loop that dring back the question...
     print("\n1.Add expenses")
@@ -70,8 +68,8 @@ while True:  # A while true loop that dring back the question...
 
 
         elif choose == 5:
-            print("Final balance:", balance)
-            print(f"\n '|> Hello.! mr/mrs {name} you currently have N{balance} in your account")
+            print("Final balance:", salary)
+            print(f"\n '|> Hello.! mr/mrs {name} you currently have N{salary} in your account")
             break # the loop break when the condition is true
 
         else:
